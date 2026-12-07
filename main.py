@@ -62,6 +62,15 @@ model = make_pipeline(
 
 model.fit(X_train, y_train)
 
+import os
+import joblib
+
+os.makedirs("models", exist_ok=True)
+
+joblib.dump(model, "models/spam_model.pkl")
+
+print("Model saved successfully!")
+
 # 4. Model Evaluation
 predictions = model.predict(X_test)
 
