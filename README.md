@@ -1,4 +1,4 @@
-##AI-Based Spam Message Classifier 📩 
+#AI-BASED SPAM MESSAGE CLASSIFIER 📩 
 
 ## 1. Project Overview
 
